@@ -1,0 +1,20 @@
+[project]
+name = "linkage2df"
+version = "1.0.0"
+description = "Convert SciPy linkage matrices to plot-ready DataFrames — used for ggplot/Plotnine dendrograms."
+authors = [
+    {name = "GabrielClave"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scipy",
+    "plotnine"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
